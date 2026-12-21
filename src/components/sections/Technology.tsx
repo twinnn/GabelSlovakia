@@ -52,6 +52,7 @@ export const Technology = () => {
               key={tech.title}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
               className="p-10 bg-white/5 border border-white/10 rounded-sm hover:border-gabel-yellow/50 transition-colors group"
             >
